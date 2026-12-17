@@ -1,6 +1,6 @@
 {
   "pack": {
-    "description": "description",
+    "description": "Framework for invoking and configuring structured game events.",
     "min_format": 129,
     "max_format": 129
   }
