@@ -1,0 +1,1 @@
+tellraw @a {"text":"Meteor shower tick","bold":true,"italic":true,"color":"yellow"}
