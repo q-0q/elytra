@@ -1,0 +1,1 @@
+tellraw @a [{"text":"The blood moon is over! ", color: "red", bold: true}]

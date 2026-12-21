@@ -1,0 +1,1 @@
+tellraw @a [{"text":"Hello from meteor shower! Duration left: ", color: "yellow"},{"score":{"name":"@s","objective":"duration"}}]

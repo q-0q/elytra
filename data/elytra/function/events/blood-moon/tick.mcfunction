@@ -1,1 +1,0 @@
-tellraw @a {"text":"Blood moon tick","bold":true,"italic":true,"color":"red"}

@@ -1,1 +1,0 @@
-execute as @e[tag=elytraEvent] at @s run function elytra:core/prepare_event_tick

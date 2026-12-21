@@ -1,0 +1,1 @@
+tellraw @a [{"text":"The meteor shower is over! ", color: "yellow", bold: true}]

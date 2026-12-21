@@ -1,1 +1,0 @@
-summon minecraft:marker 0 0 0 {Tags:["elytraEvent"],data:{tick:"elytra:events/blood-moon/tick",parameter:3}}

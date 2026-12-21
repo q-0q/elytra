@@ -1,0 +1,1 @@
+tellraw @a [{"text":"Hello from blood moon. Duration left: ", color: "red"},{"score":{"name":"@s","objective":"duration"}}]
