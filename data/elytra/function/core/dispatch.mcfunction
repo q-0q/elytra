@@ -1,2 +1,1 @@
-# read a function name from storage and execute it
-$function $(fn) with storage elytra:call payload
+$return run function $(fn) with storage elytra:call payload
