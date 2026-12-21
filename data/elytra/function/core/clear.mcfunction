@@ -1,4 +1,2 @@
-# kill all elytra event markers
-
-kill @e[tag=elytraEvent]
-tellraw @a {"text":"Killed all elytra entites","bold":true,"italic":true,"color":"blue"}
+execute in minecraft:overworld as @e[type=minecraft:marker,tag=elytraEvent] at @s run function elytra:core/event/stop
+tellraw @a {text:"Stopped all Elytra events.",color:"blue"}
