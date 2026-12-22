@@ -1,0 +1,1 @@
+tellraw @a[tag=meteorite.inspect] {text:"Meteorite #",color:"light_purple",extra:[{score:{name:"@s",objective:"elytra.id"}},{text:" | "},{nbt:"data.meteorite.preset",entity:"@s"},{text:" | Core: "},{nbt:"data.meteorite.core.x",entity:"@s"},{text:", "},{nbt:"data.meteorite.core.y",entity:"@s"},{text:", "},{nbt:"data.meteorite.core.z",entity:"@s"}]}

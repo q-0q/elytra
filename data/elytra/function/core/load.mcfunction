@@ -1,9 +1,8 @@
-execute in minecraft:overworld run forceload add 0 0
+# forceload 0 0 as this chunk is where elytra event
+# markers are summoned
+forceload add 0 0
+
+# configure scoreboard variables
 scoreboard objectives add duration dummy
-scoreboard objectives add elytra.setup dummy
-tellraw @a {text:"Elytra loaded.",color:"green"}
-# Preserve the shared owner counter so existing landed meteors cannot collide with new IDs.
-scoreboard objectives add elytra.state dummy
-scoreboard objectives add elytra.id dummy
-scoreboard players add #round elytra.state 0
-execute unless data storage elytra:runtime live run data modify storage elytra:runtime live set value []
+
+tellraw @a {text: "elytra loaded.", color: "green"}

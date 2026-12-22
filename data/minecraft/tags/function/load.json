@@ -1,3 +1,7 @@
 {
-  "values": ["elytra:core/load"]
+  "values": [
+    "elytra:core/load",
+    "app:mobs/load",
+    "app:meteor-strike/load"
+  ]
 }
